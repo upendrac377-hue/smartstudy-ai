@@ -1,0 +1,34 @@
+{
+  "name": "smartstudy-ai",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "turbo build --filter=@smartstudy/types --filter=@smartstudy/config --filter=@smartstudy/ai --filter=@smartstudy/database && turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "test": "turbo test",
+    "db:generate": "corepack pnpm --filter @smartstudy/database db:generate",
+    "db:migrate": "corepack pnpm --filter @smartstudy/database db:migrate",
+    "db:deploy": "corepack pnpm --filter @smartstudy/database db:deploy",
+    "db:seed": "corepack pnpm --filter @smartstudy/database db:seed",
+    "verify": "corepack pnpm lint && corepack pnpm typecheck && corepack pnpm test && corepack pnpm build && corepack pnpm audit --audit-level moderate",
+    "format": "prettier --write ."
+  },
+  "pnpm": {
+    "overrides": {
+      "postcss": ">=8.5.10"
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "22.19.17",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "prettier": "^3.6.2",
+    "turbo": "^2.6.3",
+    "typescript-eslint": "^8.48.0",
+    "typescript": "5.9.3"
+  }
+}

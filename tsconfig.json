@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [],
+  "references": [
+    { "path": "./apps/web" },
+    { "path": "./apps/api" },
+    { "path": "./packages/ai" },
+    { "path": "./packages/config" },
+    { "path": "./packages/database" },
+    { "path": "./packages/types" }
+  ]
+}
