@@ -2,10 +2,19 @@
 
 > Upload your notes, generate quizzes, chat with an AI tutor, and get personalized study plans — all powered by AI.
 
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-smartstudy--ai--web.vercel.app-indigo?style=for-the-badge)](https://smartstudy-ai-web.vercel.app)
+
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript)](https://typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.x-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
+[![Deployed on Vercel](https://img.shields.io/badge/Deployed_on-Vercel-black?logo=vercel)](https://smartstudy-ai-web.vercel.app)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+## 🌐 Live Demo
+
+**👉 [https://smartstudy-ai-web.vercel.app](https://smartstudy-ai-web.vercel.app)**
+
+Click **"Try Demo Account"** on the login page to explore all features instantly — no sign-up required.
 
 ---
 
@@ -97,7 +106,7 @@ smartstudy-ai/
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/smartstudy-ai.git
+git clone https://github.com/upendrac377-hue/smartstudy-ai.git
 cd smartstudy-ai
 
 # Install dependencies
